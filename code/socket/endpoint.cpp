@@ -39,7 +39,7 @@ int create_acceptor_socket() {
 	boost::asio::io_context ios;
 	unsigned short port_num = 3333;
 	// 直接构造端口，服务器只接受ipv4的协议然后把所有的连接转到port_num端口
-	boost::asio::ip::tcp::endpoint a(boost::asio::ip::tcp::endpoint(boost::asio::ip::tcp::v4(), port_num));
+	boost::asio::ip::tcp::endpoint ep(boost::asio::ip::tcp::endpoint(boost::asio::ip::tcp::v4(), port_num));
 	return 0;
 }
 
